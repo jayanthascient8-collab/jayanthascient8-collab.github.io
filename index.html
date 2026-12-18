@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Medical & Neuroscience AI/ML Research Engineer</title>
+
+<title>Jayantha Hettiarachchi | Medical & Neuroscience AI/ML Research</title>
 
 <style>
 * {
@@ -14,82 +15,98 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    line-height: 1.7;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
     color: #263445;
-    background: #f1f5fa;
+    line-height: 1.7;
 }
 
+/* HEADER */
+
 header {
-    background: linear-gradient(135deg, #071f3b, #0875b9);
-    color: white;
+    background: linear-gradient(135deg, #102b46, #176b87);
+    color: #ffffff;
     text-align: center;
     padding: 75px 20px;
 }
 
+/* NAME */
+
+header h1 {
+    font-size: 42px;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+/* PROFESSIONAL POSITION */
+
 header h2 {
     font-size: 23px;
-    font-weght: normal;
+    font-weight: 600;
     color: #ffffff;
-    margin: 15px auto;
-    max-width: 100%;
     line-height: 1.5;
-    overflow-wrap: anywhere;
+    max-width: 850px;
+    margin: 0 auto 18px;
+    overflow-wrap: break-word;
 }
+
+/* SPECIALISATIONS */
 
 header p {
-    font-size: 17px;
+    font-size: 16px;
+    color: #dcecf5;
+    margin-top: 8px;
 }
 
+/* NAVIGATION */
+
 nav {
-    background: #071f38;
+    background: #102b46;
+    padding: 15px 10px;
     text-align: center;
-    padding: 16px;
     position: sticky;
     top: 0;
-    z-index: 100;
+    z-index: 10;
 }
 
 nav a {
-    color: white;
+    display: inline-block;
+    color: #ffffff;
     text-decoration: none;
-    margin: 0 12px;
-    font-weight: bold;
+    margin: 5px 10px;
     font-size: 14px;
+    font-weight: 600;
 }
 
 nav a:hover {
-    color: #55c7ff;
+    color: #65d6d0;
 }
 
-.container {
-    max-width: 1100px;
-    margin: auto;
-    padding: 25px 20px;
-}
+/* MAIN SECTIONS */
 
 section {
-    background: white;
-    margin: 25px 0;
-    padding: 30px;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px;
+    background: #ffffff;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    box-shadow: 0 3px 14px rgba(0,0,0,0.06);
 }
 
-h2 {
-    color: #07518a;
-    border-bottom: 2px solid #d7e8f5;
-    padding-bottom: 12px;
+section h2 {
+    color: #176b87;
+    font-size: 27px;
     margin-bottom: 20px;
+    border-bottom: 2px solid #dceaf0;
+    padding-bottom: 10px;
 }
 
 h3 {
-    color: #145b8b;
-    margin: 15px 0 8px;
-}
-
-p {
-    margin-bottom: 12px;
+    color: #174b68;
+    margin-top: 18px;
+    margin-bottom: 8px;
 }
 
 ul {
@@ -97,55 +114,42 @@ ul {
 }
 
 li {
-    margin-bottom: 9px;
+    margin-bottom: 8px;
 }
 
-.card {
-    background: #f0f7fc;
-    padding: 20px;
-    margin: 15px 0;
-    border-left: 4px solid #1684c5;
-    border-radius: 8px;
-}
+/* MOBILE RESPONSIVE DESIGN */
 
-.tag {
-    display: inline-block;
-    background: #e0f1ff;
-    color: #07518a;
-    padding: 6px 13px;
-    margin: 5px;
-    border-radius: 20px;
-    font-size: 14px;
-}
+@media (max-width: 600px) {
 
-.contact a {
-    color: #0876bd;
-    font-weight: bold;
-}
-
-footer {
-    background: #071f38;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-@media(max-width:700px) {
-    header h1 {
-        font-size: 25px;
+    header {
+        padding: 55px 18px;
     }
 
-    nav {
-        position: static;
-        line-height: 2.5;
+    header h1 {
+        font-size: 32px;
+    }
+
+    header h2 {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+    header p {
+        font-size: 14px;
     }
 
     nav a {
-        margin: 5px 7px;
+        margin: 5px;
+        font-size: 13px;
     }
 
     section {
-        padding: 20px;
+        margin: 20px 12px;
+        padding: 22px;
+    }
+
+    section h2 {
+        font-size: 23px;
     }
 }
 </style>
@@ -153,16 +157,28 @@ footer {
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <h1>Jayantha Hettiarachchige</h1>
-    <h2>Medical & Neuroscience AI/ML Research Engineer</h2>
-    <p>Machine Learning | Deep Learning | Computational Neuroscience</p>
-    <p>Medical Research | Neuroimaging | Artificial Intelligence</p>
+
+    <h1>Jayantha Hettiarachchi</h1>
+
+    <h2>
+        Medical &amp; Neuroscience AI/ML Research Engineer
+    </h2>
+
+    <p>
+        Biological Sciences | Machine Learning |
+        Deep Learning | Computational Neuroscience
+    </p>
+
     <p>Sri Lanka</p>
+
 </header>
 
+<!-- NAVIGATION -->
+
 <nav>
-    <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#education">Education</a>
     <a href="#certifications">Certifications</a>
@@ -171,47 +187,42 @@ footer {
     <a href="#contact">Contact</a>
 </nav>
 
-<div class="container">
-
-<section id="home">
-    <h2>Welcome to My Portfolio</h2>
-    <p>
-        Welcome to my professional portfolio. I am developing my
-        knowledge and practical skills in Artificial Intelligence,
-        Machine Learning, Deep Learning and Neuroscience.
-    </p>
-    <p>
-        My long-term goal is to contribute to medical and neuroscience
-        research through computational methods and AI-based approaches.
-    </p>
-</section>
+<!-- ABOUT SECTION -->
 
 <section id="about">
+
     <h2>About Me</h2>
 
     <p>
-        I have an academic background in Biological Sciences and
-        Counselling Psychology, together with professional experience
-        in science education.
+        I have an academic background in Biological Sciences
+        and Counselling Psychology, with additional training
+        in Artificial Intelligence, Machine Learning and
+        Deep Learning.
     </p>
 
     <p>
-        My interests have developed towards Artificial Intelligence,
-        Machine Learning, Deep Learning and their applications in
-        medical science and neuroscience.
+        My main research interests are Medical AI/ML,
+        Computational Neuroscience, Neuroimaging and
+        the application of artificial intelligence
+        to brain-related research.
     </p>
 
     <p>
-        I am particularly interested in computational neuroscience,
-        neuroimaging, brain-related research and developing
-        machine learning and deep learning approaches for medical data.
+        I am developing practical skills in machine learning,
+        deep learning, Python programming and medical
+        data analysis.
     </p>
 
     <p>
-        I am currently strengthening my practical programming,
-        model development and research skills.
+        My long-term goal is to contribute to medical
+        and neuroscience research through AI and
+        computational approaches.
     </p>
-</<section id="education">
+
+</section>
+</body>
+</html>
+<section id="education">
     <h2>Academic Qualifications</h2>
 
     <div class="card">
@@ -252,37 +263,125 @@ footer {
         <li>Front-End Web Development – University of Moratuwa.</li>
     </ul>
 </section>
-
 <section id="skills">
-    <h2>Technical Skills and Knowledge</h2>
+    <h2>Technical Skills</h2>
 
-    <h3>Programming and Data Science</h3>
-    <span class="tag">Python</span>
-    <span class="tag">NumPy</span>
-    <span class="tag">Pandas</span>
-    <span class="tag">Matplotlib</span>
-    <span class="tag">Data Preprocessing</span>
+    <h3>1. Programming & Data Science</h3>
+    <div class="skill-tags">
+        <span class="tag">Python</span>,
+        <span class="tag">NumPy</span>,
+        <span class="tag">Pandas</span>
+        <span class="tag">Matplotlib</span>.
+        <span class="tag">Seaborn</span>,
+        <span class="tag">Scikit-learn</span>,
+        <span class="tag">TensorFlow</span>,
+        <span class="tag">Keras</span>,
+        <span class="tag">Google Colab</span>,
+        <span class="tag">Jupyter Notebook</span>,
+        <span class="tag">Anaconda</span>,
+        <span class="tag">Data Structures</span>,
+        <span class="tag">Object-Oriented Programming (OOP)</span>,
+        <span class="tag">HTML</span>,
+        <span class="tag">CSS</span>,
+        <span class="tag">JavaScript</span>,
+        <span class="tag">Git</span>,
+        <span class="tag">GitHub</span>,
+    </div>
 
-    <h3>Machine Learning</h3>
-    <span class="tag">Classification</span>
-    <span class="tag">Regression</span>
-    <span class="tag">Feature Scaling</span>
-    <span class="tag">Cross Validation</span>
-    <span class="tag">Model Evaluation</span>
+    <h3>2. Machine Learning</h3>
+    <div class="skill-tags">
+        <span class="tag">Supervised Learning</span>,
+        <span class="tag">Unsupervised Learning</span>,
+        <span class="tag">Classification</span>,
+        <span class="tag">Regression</span>,
+        <span class="tag">Clustering</span>,
+        <span class="tag">Feature Selection</span>,
+        <span class="tag">Feature Engineering</span>,
+        <span class="tag">Data Loading</span>,
+        <span class="tag">Data Exploration</span>,
+        <span class="tag">Data Cleaning</span>,
+        <span class="tag">Data Preprocessing</span>,
+        <span class="tag">Missing Value Handling</span>,
+        <span class="tag">Categorical Data Encoding</span>,
+        <span class="tag">Feature Scaling</span>,
+        <span class="tag">Train-Test Split</span>,
+        <span class="tag">Model Training</span>,
+        <span class="tag">Cross-Validation</span>,
+        <span class="tag">Hyperparameter Tuning</span>,
+        <span class="tag">Model Prediction</span>,
+        <span class="tag">Model Evaluation</span>,
+        <span class="tag">Accuracy</span>,
+        <span class="tag">Precision</span>,
+        <span class="tag">Recall</span>,
+        <span class="tag">F1-Score</span>,
+        <span class="tag">Confusion Matrix</span>,
+   
+    </div>
 
-    <h3>Deep Learning</h3>
-    <span class="tag">Neural Networks</span>
-    <span class="tag">CNN</span>
-    <span class="tag">TensorFlow</span>
-    <span class="tag">Deep Learning Applications</span>
+    <h3>3. Deep Learning</h3>
+    <div class="skill-tags">
+        <span class="tag">Deep Learning</span>,
+        <span class="tag">Artificial Neural Networks (ANN)</span>,
+        <span class="tag">Neural Networks (NN)</span>,
+        <span class="tag">Feedforward Neural Networks</span>,
+        <span class="tag">Convolutional Neural Networks (CNN)</span>,
+        <span class="tag">Recurrent Neural Networks (RNN)</span>,
+        <span class="tag">Long Short-Term Memory (LSTM)</span>,
+        <span class="tag">Forward Propagation</span>,
+        <span class="tag">Backpropagation</span>,
+        <span class="tag">Activation Functions</span>,
+        <span class="tag">Loss Functions</span>,
+        <span class="tag">Gradient Descent</span>,
+        <span class="tag">Optimisation Algorithms</span>,
+        <span class="tag">Learning Rate</span>,
+        <span class="tag">Epochs</span>,
+        <span class="tag">Batch Size</span>,
+        <span class="tag">Training Data</span>,
+        <span class="tag">Validation Data</span>,
+        <span class="tag">Testing Data</span>,
+        <span class="tag">Transfer Learning</span>,
+        <span class="tag">Model Training</span>,
+        <span class="tag">Model Validation</span>,
+        <span class="tag">Model Evaluation</span>,
+        <span class="tag">TensorFlow</span>,
+        <span class="tag">Keras</span>,
+        
+    </div>
 
-    <h3>Neuroscience and Medical Research</h3>
-    <span class="tag">Computational Neuroscience</span>
-    <span class="tag">Neuroanatomy</span>
-    <span class="tag">MRI</span>
-    <span class="tag">fMRI</span>
-    <span class="tag">Brain Research</span>
-</<section id="research">
+    <h3>4. Neuroscience & Medical Research</h3>
+    <div class="skill-tags">
+        <span class="tag">Biological Sciences</span>
+        <span class="tag">Human Neuroanatomy</span>
+        <span class="tag">Neurophysiology</span>
+        <span class="tag">Computational Neuroscience</span>
+        <span class="tag">Medical Neuroscience</span>
+        <span class="tag">Cognitive Neuroscience</span>
+        <span class="tag">Brain Structure and Function</span>
+        <span class="tag">Neural Networks</span>
+        <span class="tag">Neurons</span>
+        <span class="tag">Synapses</span>
+        <span class="tag">Neurotransmitters</span>
+        <span class="tag">Action Potentials</span>
+        <span class="tag">Neuroplasticity</span>
+        <span class="tag">Central Nervous System</span>
+        <span class="tag">Peripheral Nervous System</span>
+        <span class="tag">Neuroimaging</span>
+        <span class="tag">MRI</span>
+        <span class="tag">fMRI</span>
+        <span class="tag">BOLD Signal</span>
+        <span class="tag">Brain Connectivity</span>
+        <span class="tag">Medical Data Analysis</span>
+        <span class="tag">Medical Image Analysis</span>
+        <span class="tag">Disease Prediction</span>
+        <span class="tag">Clinical Data Analysis</span>
+        <span class="tag">AI in Healthcare</span>
+        <span class="tag">Machine Learning in Medicine</span>
+        <span class="tag">Deep Learning in Medical Research</span>
+        <span class="tag">AI Applications in Neuroscience</span>
+        <span class="tag">Brain-Related Disease Research</span>
+    </div>
+</section>
+<section id="research">
     <h2>Research Interests and Projects</h2>
 
     <div class="card">
@@ -349,7 +448,7 @@ footer {
 </div>
 
 <footer>
-    <p>©️ 2026 Medical & Neuroscience AI/ML Research Portfolio</p>
+    <p>© 2026 Medical & Neuroscience AI/ML Research Portfolio</p>
     <p>Learning, Research and Innovation</p>
 </footer>
 
